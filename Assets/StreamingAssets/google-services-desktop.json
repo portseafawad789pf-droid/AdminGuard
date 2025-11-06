@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "91990258774",
+    "firebase_url": "https://guard-app-24dca-default-rtdb.firebaseio.com",
+    "project_id": "guard-app-24dca",
+    "storage_bucket": "guard-app-24dca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91990258774:android:187b7a125052fb4a3237f7",
+        "android_client_info": {
+          "package_name": "com.portsea.guard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAP8xWUDRZkjlMXZMQ_X4awQoTJVd_SOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

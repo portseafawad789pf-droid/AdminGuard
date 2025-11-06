@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f91a9d5a5b224214688be54b1af4c7b4
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287323
+  packageName: QR Code Sharing System
+  packageVersion: 1.0
+  assetPath: Assets/QRCodeShare/DemoScene/DemoScene.unity
+  uploadId: 670055
